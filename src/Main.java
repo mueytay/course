@@ -17,6 +17,7 @@ public class Main {
         System.out.println(staff5);
         System.out.println(staff6);
         System.out.println(staff7);
+
         staff1.printShortInfo();
         staff2.printShortInfo();
         staff3.printShortInfo();
@@ -24,12 +25,14 @@ public class Main {
         staff5.printShortInfo();
         staff6.printShortInfo();
         staff7.printShortInfo();
+
         System.out.println(staff1.equals(staff2));
         System.out.println(staff2.equals(staff3));
         System.out.println(staff3.equals(staff4));
         System.out.println(staff4.equals(staff5));
         System.out.println(staff4.equals(staff6));
         System.out.println(staff4.equals(staff7));
+
         EmployeeBook employeeBook = new EmployeeBook();
         employeeBook.addEmployee(staff1);
         employeeBook.addEmployee(staff2);
@@ -52,7 +55,7 @@ public class Main {
         employeeBook.finfEmploeesalaryLesswage(450, 6);
         System.out.println("Есть ли сотрудник (по начислению зарплаты)");
         employeeBook.existEmployee(staff3);
-        employeeBook.freeSpase(new Employee("Василий Иванович Чапаев",1,45));
+        employeeBook.freeSpase(new Employee("Василий Иванович Чапаев", 1, 45));
         employeeBook.getEmployeeId(3);
 
     }
